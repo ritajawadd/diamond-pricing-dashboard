@@ -4,7 +4,7 @@ Assignment 3 · Executive Business Intelligence
 
 This Streamlit dashboard helps a retail pricing team compare listed prices for 53,940 round-cut diamonds. Filter by cut, color, clarity, or carat weight. Four KPI cards show the selected segment against the full dataset, three interactive Plotly charts show price patterns, and the download button exports the filtered rows with price per carat.
 
-**Live demo** · Pending GitHub publication and Streamlit Community Cloud deployment.
+**Live demo** · [Open the Diamond Pricing Dashboard](https://diamond-pricing-dashboard-edpkafpe3ngnkvznnappcvb.streamlit.app/)
 
 ## Dashboard preview
 
